@@ -436,6 +436,183 @@ const AlgorithmQuestions = {
             correct: 1,
             explanation: 'Boyer-Moore算法从右向左匹配，利用坏字符规则实现高效跳跃',
             visualization: 'boyerMoore'
+        },
+        {
+            id: 'str_7',
+            title: '字符串反转',
+            question: '原地反转字符串的空间复杂度是?',
+            options: ['O(n)', 'O(log n)', 'O(1)', 'O(n²)'],
+            correct: 2,
+            explanation: '原地反转只需要常数级别的额外空间，使用双指针交换即可',
+            visualization: 'palindrome'
+        },
+        {
+            id: 'str_8',
+            title: 'Rabin-Karp算法',
+            question: 'Rabin-Karp算法的核心思想是什么?',
+            options: ['动态规划', '哈希比较', '分治法', '贪心算法'],
+            correct: 1,
+            explanation: 'Rabin-Karp算法使用滚动哈希来快速比较字符串，适合多模式匹配',
+            visualization: 'stringHash'
+        },
+        {
+            id: 'str_9',
+            title: '字符串匹配',
+            question: '朴素字符串匹配算法的最坏时间复杂度是?',
+            options: ['O(n)', 'O(m+n)', 'O(nm)', 'O(n log n)'],
+            correct: 2,
+            explanation: '朴素算法在最坏情况下需要比较每个位置，时间复杂度为O(nm)',
+            visualization: 'kmp'
+        },
+        {
+            id: 'str_10',
+            title: '后缀数组',
+            question: '后缀数组主要用于解决什么问题?',
+            options: ['数值排序', '字符串排序和匹配', '图遍历', '树搜索'],
+            correct: 1,
+            explanation: '后缀数组将所有后缀排序，可用于解决最长公共子串、字符串匹配等问题',
+            visualization: 'kmp'
+        }
+    ],
+    greedy: [
+        {
+            id: 'greedy_1',
+            title: '活动选择问题',
+            question: '活动选择问题使用什么策略最优?',
+            options: ['动态规划', '贪心算法', '分治法', '回溯法'],
+            correct: 1,
+            explanation: '活动选择问题可以用贪心算法解决，每次选择结束时间最早的活动',
+            visualization: 'activitySelection'
+        },
+        {
+            id: 'greedy_2',
+            title: '霍夫曼编码',
+            question: '霍夫曼编码是什么类型的算法?',
+            options: ['动态规划', '贪心算法', '分治法', '回溯法'],
+            correct: 1,
+            explanation: '霍夫曼编码使用贪心策略，每次合并频率最小的两个节点',
+            visualization: 'huffman'
+        },
+        {
+            id: 'greedy_3',
+            title: '区间调度',
+            question: '求最大不相交区间数量的最优解法是?',
+            options: ['暴力枚举', '动态规划', '贪心按结束时间排序', '贪心按开始时间排序'],
+            correct: 2,
+            explanation: '按结束时间排序后贪心选择，可以得到最大不相交区间数量',
+            visualization: 'activitySelection'
+        },
+        {
+            id: 'greedy_4',
+            title: '分数背包问题',
+            question: '分数背包问题可以用什么算法最优解决?',
+            options: ['动态规划', '贪心算法', '回溯法', '分支限界法'],
+            correct: 1,
+            explanation: '分数背包问题可以贪心地选择性价比最高的物品',
+            visualization: 'knapsack'
+        },
+        {
+            id: 'greedy_5',
+            title: '最小生成树',
+            question: 'Prim算法是什么类型的算法?',
+            options: ['动态规划', '贪心算法', '分治法', '回溯法'],
+            correct: 1,
+            explanation: 'Prim算法使用贪心策略，每次选择连接已选顶点和未选顶点的最小边',
+            visualization: 'kruskal'
+        }
+    ],
+    divideconquer: [
+        {
+            id: 'dc_1',
+            title: '归并排序',
+            question: '归并排序使用什么算法思想?',
+            options: ['贪心', '动态规划', '分治', '回溯'],
+            correct: 2,
+            explanation: '归并排序将数组分成两半分别排序，然后合并，是典型的分治算法',
+            visualization: 'mergeSort'
+        },
+        {
+            id: 'dc_2',
+            title: '快速排序',
+            question: '快速排序的平均时间复杂度是?',
+            options: ['O(n)', 'O(n log n)', 'O(n²)', 'O(log n)'],
+            correct: 1,
+            explanation: '快速排序平均情况下每次划分将问题规模减半，时间复杂度为O(n log n)',
+            visualization: 'quickSort'
+        },
+        {
+            id: 'dc_3',
+            title: '二分搜索',
+            question: '二分搜索是什么类型的算法?',
+            options: ['贪心', '动态规划', '分治', '回溯'],
+            correct: 2,
+            explanation: '二分搜索每次将搜索范围缩小一半，是分治思想的体现',
+            visualization: 'binarySearch'
+        },
+        {
+            id: 'dc_4',
+            title: '最大子数组和',
+            question: '用分治法求最大子数组和的时间复杂度是?',
+            options: ['O(n)', 'O(n log n)', 'O(n²)', 'O(log n)'],
+            correct: 1,
+            explanation: '分治法将数组分成两半，递归求解后合并，时间复杂度为O(n log n)',
+            visualization: 'maxSubarray'
+        },
+        {
+            id: 'dc_5',
+            title: 'Strassen算法',
+            question: 'Strassen矩阵乘法的时间复杂度是?',
+            options: ['O(n³)', 'O(n²·⁸⁰⁷)', 'O(n²)', 'O(n log n)'],
+            correct: 1,
+            explanation: 'Strassen算法将矩阵乘法的时间复杂度从O(n³)降低到约O(n²·⁸⁰⁷)',
+            visualization: 'mergeSort'
+        }
+    ],
+    hash: [
+        {
+            id: 'hash_1',
+            title: '哈希表',
+            question: '哈希表的平均查找时间复杂度是?',
+            options: ['O(n)', 'O(log n)', 'O(1)', 'O(n²)'],
+            correct: 2,
+            explanation: '在理想情况下，哈希表可以在O(1)时间内完成查找',
+            visualization: 'stringHash'
+        },
+        {
+            id: 'hash_2',
+            title: '哈希冲突',
+            question: '解决哈希冲突的常用方法不包括?',
+            options: ['链地址法', '开放寻址法', '再哈希法', '冒泡法'],
+            correct: 3,
+            explanation: '冒泡法是排序算法，不是解决哈希冲突的方法',
+            visualization: 'stringHash'
+        },
+        {
+            id: 'hash_3',
+            title: '哈希函数',
+            question: '好的哈希函数应该具备什么特性?',
+            options: ['产生很多冲突', '计算复杂', '分布均匀', '输出固定长度'],
+            correct: 2,
+            explanation: '好的哈希函数应该使键值均匀分布，减少冲突',
+            visualization: 'stringHash'
+        },
+        {
+            id: 'hash_4',
+            title: '负载因子',
+            question: '哈希表的负载因子是指?',
+            options: ['表的大小', '元素数量', '元素数量/表大小', '冲突次数'],
+            correct: 2,
+            explanation: '负载因子 = 已存储元素数量 / 哈希表大小，反映表的填充程度',
+            visualization: 'stringHash'
+        },
+        {
+            id: 'hash_5',
+            title: 'LRU缓存',
+            question: '实现LRU缓存通常使用什么数据结构?',
+            options: ['数组', '链表', '哈希表+双向链表', '栈'],
+            correct: 2,
+            explanation: '哈希表提供O(1)查找，双向链表维护访问顺序，两者结合实现LRU',
+            visualization: 'stringHash'
         }
     ]
 };
